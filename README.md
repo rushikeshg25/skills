@@ -60,6 +60,9 @@ See [Getting started](docs/getting-started.md) for full-collection installs, exa
 | [`html-explainer`](skills/html-explainer/SKILL.md) | An HTML page with visuals and interactions that explain a topic. | User |
 | [`add-diagram`](skills/add-diagram/SKILL.md) | A diagram integrated into an existing Markdown or HTML document. | User |
 | [`explainer-video`](skills/explainer-video/SKILL.md) | A rendered video, editable source, transcript, and optional synchronized narration. | User |
+| [`video-explanation`](skills/video-explanation/SKILL.md) | A narrated short with animated diagrams, captions, a cover and an editable Explainroo project. | Model or user |
+
+For a short lesson, try the [runnable database index example](skills/video-explanation/references/render.md). Choose `explainer-video` when you want a bespoke lesson with an open choice of renderer and optional narration.
 
 Choose prose for a direct explanation, a diagram for relationships, HTML for exploration, and video for a paced visual lesson. The writing skill uses a practical simplified style; it does not certify ASD-STE100 compliance.
 

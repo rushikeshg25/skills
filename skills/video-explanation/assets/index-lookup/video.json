@@ -1,0 +1,17 @@
+{
+  "title": "How does a database find order 42?",
+  "defaults": "0.6",
+  "size": "9:16",
+  "fps": 30,
+  "theme": "clean",
+  "brand": { "background": "#0B152A", "accent": "#5BE8CB" },
+  "camera": "still",
+  "transition": "push",
+  "voice": "af_bella",
+  "speed": 0.97,
+  "captions": "bold",
+  "music": false,
+  "sfx": "minimal",
+  "watermark": false,
+  "cover": "search@1.5"
+}

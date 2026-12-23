@@ -46,6 +46,7 @@ These examples use Codex's `$skill-name` syntax. For Claude Code, start the requ
 | Explore interactively | “Use $html-explainer to explain compound interest with an adjustable rate.” | An HTML file with a working example and useful controls. |
 | Add a visual | “Use $add-diagram to add the retry sequence to docs/design.md.” | An edited document with a diagram compatible with its renderer. |
 | Make a video | “Use $explainer-video to make a 60-second dot-product explanation with local narration.” | A playable video and source, or a precise production blocker. |
+| Render a narrated Short | “Use $video-explanation to show how an index finds order 42 in 45 seconds.” | A vertical MP4, captions, cover and editable project. See the [Explainroo example](../skills/video-explanation/references/render.md). |
 | Reconstruct history | “Use $history-skill to reconstruct the authentication migration from Git history.” | A chronology with evidence and uncertainty clearly identified. |
 
 Use real files and records that you can inspect. A prompt does not supply unavailable repository, database, or service access; the agent should identify missing evidence rather than invent a result.
