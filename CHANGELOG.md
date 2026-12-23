@@ -6,6 +6,8 @@ User-visible changes to this skill collection. Dates record changes on `main` in
 
 ### Changed
 
+- Replace the user-only `explainer-video` skill with [`video-explanation`](skills/video-explanation/SKILL.md). It supports automatic selection, custom durations, optional narration and a [runnable Explainroo example](skills/video-explanation/references/render.md). Install the new name and update prompts to `$video-explanation` or `/video-explanation`. The old command has no alias. See [migration steps](docs/getting-started.md#update-an-installation).
+
 - **`html-explainer`:** Restore static charts and flowcharts by default. Remove the animated-visuals guide; animation now requires an explicit request.
 
 - Skill-specific improvements and review examples are listed in the [per-skill change notes](docs/changes/).
@@ -15,7 +17,6 @@ User-visible changes to this skill collection. Dates record changes on `main` in
 
 ### Added
 
-- [`video-explanation`](skills/video-explanation/SKILL.md) turns a question or source into a narrated short with animated diagrams, captions and a cover. Try the [database index lesson and other examples](skills/video-explanation/references/examples.md).
 - **`pr-description`:** Write clear PR and MR descriptions using `easy-understanding`, with concrete examples and evidence-based validation. See the [design notes](docs/changes/pr-description.md).
 - This changelog, with linked historical entries and migration guidance for renamed skills.
 - A getting-started guide with example prompts, installation updates, decision-log setup, and troubleshooting.

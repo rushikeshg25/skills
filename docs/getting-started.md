@@ -45,7 +45,7 @@ These examples use Codex's `$skill-name` syntax. For Claude Code, start the requ
 | Explain clearly | “Use $easy-understanding to explain replication lag to a new engineer.” | Direct technical prose with necessary terms and qualifications preserved. |
 | Explore interactively | “Use $html-explainer to explain compound interest with an adjustable rate.” | An HTML file with a working example and useful controls. |
 | Add a visual | “Use $add-diagram to add the retry sequence to docs/design.md.” | An edited document with a diagram compatible with its renderer. |
-| Make a video | “Use $explainer-video to make a 60-second dot-product explanation with local narration.” | A playable video and source, or a precise production blocker. |
+| Make a video lesson | “Use $video-explanation to teach the dot product in three minutes with local narration.” | A landscape MP4, source, transcript and captions. See the [timed storyboard](../skills/video-explanation/references/examples.md#a-three-minute-math-lesson). |
 | Render a narrated Short | “Use $video-explanation to show how an index finds order 42 in 45 seconds.” | A vertical MP4, captions, cover and editable project. See the [Explainroo example](../skills/video-explanation/references/render.md). |
 | Reconstruct history | “Use $history-skill to reconstruct the authentication migration from Git history.” | A chronology with evidence and uncertainty clearly identified. |
 
@@ -80,6 +80,8 @@ npx skills@latest update
 ```
 
 Follow the installer's output to confirm which copies changed. After a rename, check for an old copy that could still appear in your agent. `ste-writing` became `easy-understanding`; the old command is not an alias.
+
+The video skill moved from `explainer-video` to `video-explanation`. Install the new name, update saved prompts to `$video-explanation` in Codex or `/video-explanation` in Claude Code, and remove any leftover old copy after saving local edits. The new skill also supports automatic selection for video requests.
 
 ## When something does not work
 

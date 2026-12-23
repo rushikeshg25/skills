@@ -1,33 +1,40 @@
 ---
 name: video-explanation
-description: Make a short narrated explainer MP4 from a question, article, code example or diagram. Use for requests to produce an animated lesson, Reel or Short with Explainroo or a similar local renderer. Skip requests for prose, a standalone script, an interactive web page or editing an existing recording.
+description: Create a rendered explainer video with animated diagrams, math, charts or demonstrations, with or without narration. Use for video lessons, walkthroughs, Reels and Shorts from a question, article, code or data. Skip requests for prose, a script alone, an interactive web page or editing an existing recording.
 metadata:
   author: rushikesh
 ---
 
 # Video Explanation
 
-Show how one thing works. Deliver the rendered video and the project someone can edit to make the next version. Respect a request for a plan or script only. Creating a video leaves it local unless the user asks to publish it.
+Teach one idea through a sequence of visible changes. Deliver a playable video and editable source. If the user asks for a storyboard or script only, stop there. Keep the result local unless the user requests publication.
 
-## Find a question worth watching
+## Set the length and format
 
-- Use the supplied material first. Pick one concrete input and a result the viewer can predict. Verify the mechanism, label invented data and save links and assumptions in `sources.md`. If a source is inaccessible, identify the gap before attributing claims to it.
-- Follow the requested audience, length, language, frame and audio. A useful default is a 45–60 second portrait video for beginners with conversational narration. Use a wide canvas when the lesson needs room for a comparison. Leave out mascots, logos, channel names and branded footers by default.
-- Open on the problem in the first five seconds. Put the object and question on frame one. Show the obvious approach, reveal the hidden step and test the result with the original input. End with a consequence or limit that changes what the viewer would do.
-- For each scene, name the visible change and the word that triggers it. Keep the same object, number and color meaning across cuts. If every scene could be a static title card, redesign the explanation before rendering.
+- Honor the user's duration, range or maximum, including requests longer than five minutes. For “exactly”, match the runtime to frame precision. For “about”, favor a natural ending near the target. For “under”, keep the whole export below the limit, including the end hold. Check the encoded duration against the actual request.
+- When no length is given, let the material decide. For a full lesson, aim for 2–5 minutes. A simple idea or a requested Short can take less. End when the example answers the question.
+- Match the audience, language, narration and aspect ratio. Use portrait for a Reel or Short and landscape for a wide comparison or derivation when the user leaves the choice open. Leave out mascots, logos, channel names and branded footers by default.
 
-## Build the video
+## Plan the explanation
 
-Use [the local rendering workflow](references/render.md) for Explainroo setup, precise cue syntax, commands and export checks. The [runnable index example](assets/index-lookup/) follows a single order from a table scan through an index lookup. See [worked briefs](references/examples.md) for other topics and formats.
+1. Start with the supplied material. Pick one concrete input and a result the viewer can predict. Verify claims and calculations, label illustrative data and save sources and assumptions in `sources.md`.
+2. Put the question and its subject on screen in the first few seconds. Show the obvious approach, reveal the hidden step and test the result with the original input. Close on a consequence or limit.
+3. Sketch each scene's teaching point, visible change, spoken cue or silent label, transition and estimated time. For a longer lesson, group scenes into chapters with a question and payoff each. Carry the example forward across chapters.
+4. Continue into production unless the user asked to review the plan first. See [worked examples](references/examples.md) for a short database lookup, a longer math lesson and other formats.
 
-1. Create a new project folder. Save the script, scene code, settings, sources, original assets and outputs together. Work on a copy of any supplied template. Replace topic-specific cues, labels, data, cover and citations together.
-2. Write for the ear. Read numbers and abbreviations aloud, use short sentences and leave time for the reveal. Generate narration before locking the animation. Use the measured words to time movement and captions. For a silent request, use visible explanation and explicit scene durations.
-3. Anchor the subject to the usable center. Balance comparisons around it and keep a clear caption band. Keep one focal action per beat. Show a route before moving a token along it. Hold the destination so the viewer can connect cause and effect. Cut on a shared shape or position, and use a transition only when it helps track a change.
-4. Use a diagram for abstract relationships. When depth or occlusion matters, consider an original Blender cutaway. Render the 3D motion separately, composite it into the timed scene, and keep the editable scene and relative assets. Keep labels in screen space. Avoid adding a 3D dependency to a flat diagram.
-5. Use a local voice or the user's authorized recording. Check the chosen renderer and voice before spending credits or sending source material to a provider. If Explainroo is unavailable, use a suitable local equivalent such as a frame-driven Canvas animation with FFmpeg. Preserve the requested format and narration. If a required capability is missing, report exactly what remains unfinished.
+## Choose motion that teaches
 
-## Check and deliver
+Center the focal action in the usable frame. Balance comparisons, reserve space for captions and let the result settle before cutting. Use a shared position or shape to connect scenes. When two titles occupy the same space, cut or slide between them to avoid overlapping letters.
 
-Review the actual encoded MP4. Inspect the hook, transitions, a moving intermediate state, the reveal and final frame at viewing size. Compare the diagram and captions with the script. Listen for cut words, mispronounced terms and audio drift. Fix observed problems and verify the replacement file.
+- **Math.** Introduce the objects before transforming them. Keep notation stable. Show what stays fixed and check one intermediate calculation as well as the answer.
+- **Charts.** Preserve axes, units and series colors across comparisons. Signal any scale change. Distinguish observations from interpolated motion and leave gaps where measurements are missing.
+- **Processes.** Establish the route, label branch conditions and then move the token. Show parallel work concurrently. Inspect a frame where both branches are active.
+- **Physical mechanisms.** When depth or occlusion matters, consider an original Blender cutaway. Composite the rendered motion into the scene, keep labels in screen space and retain the editable model.
 
-Return the MP4, editable project, transcript, timed captions for speech, cover image, source notes and exact rebuild command. Report duration, dimensions, audio status and meaningful verification limits. A preview sheet alone does not establish that the exported movie plays.
+## Render and deliver
+
+Use [the Explainroo workflow](references/render.md) for setup, speech cues and commands. The [runnable project](assets/index-lookup/) demonstrates a narrated index lookup. Read [production decisions](references/production.md) for other renderers, silent videos, narration, runtime adjustments and export checks.
+
+Preview the hardest scene. Drive animation, captions and audio from one measured timeline. Render the full video and inspect the encoded file. Fix observed problems and verify the replacement. If a required capability is unavailable, preserve the work and report the specific blocker and missing outputs.
+
+Link the video, editable project, transcript or silent scene descriptions, timed captions for speech, cover and source notes. Include the exact rebuild command and dependencies. Report actual duration, dimensions, audio status and which checks ran.

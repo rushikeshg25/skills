@@ -14,6 +14,22 @@
 | Lookup | A pointer connects the sorted key to the original row. | Its endpoint lands on 42 in the table, even though the two positions differ. |
 | Cost | Inserting 52 lights up both the table and index. | The viewer sees the maintenance cost without a fabricated timing comparison. |
 
+## A three-minute math lesson
+
+> Use $video-explanation to teach the dot product in three minutes. Use a wide frame, a geometric example and local narration.
+
+Keep the horizontal vector **a** = (3, 0) fixed. Rotate a second vector **b** of length 2 around the same origin. Draw its signed horizontal projection and update **a** · **b** = 6 cos θ from the same angle used to draw the vector.
+
+| Time | Visual and narration |
+| --- | --- |
+| 0:00–0:20 | Show two arrows with fixed lengths. Ask how turning one can change the sign of the answer. |
+| 0:20–1:00 | Start with both pointing right. Project **b** onto the horizontal axis. Multiply 3 by 2 to get 6. |
+| 1:00–1:45 | Rotate to 60°. Pause on a projection of 1 and a dot product of 3. Continue to 90° and show zero. |
+| 1:45–2:30 | Rotate through 120°. The projection is now −1 and the dot product is −3. Keep the axes fixed. |
+| 2:30–3:00 | Pause at 180° for a prediction. Reveal −6, then compare aligned, perpendicular and opposed arrows. |
+
+These are planning times. Adjust the scene lengths to the measured voice. When the user asks for a longer lesson, use the extra time for a second worked example or a derivation.
+
 ## A networking article in one minute
 
 > Use $video-explanation to turn this article about caching into a 60-second Short. Follow one image request and explain why the second visit can be faster.
