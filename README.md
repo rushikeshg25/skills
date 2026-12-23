@@ -59,7 +59,9 @@ See [Getting started](docs/getting-started.md) for full-collection installs, exa
 | [`pr-description`](skills/pr-description/SKILL.md) | Plain-language PR and MR descriptions explaining the change, purpose, and a useful example. | Model or user |
 | [`html-explainer`](skills/html-explainer/SKILL.md) | An HTML page with visuals and interactions that explain a topic. | User |
 | [`add-diagram`](skills/add-diagram/SKILL.md) | A diagram integrated into an existing Markdown or HTML document. | User |
-| [`explainer-video`](skills/explainer-video/SKILL.md) | A rendered video, editable source, transcript, and optional synchronized narration. | User |
+| [`video-explanation`](skills/video-explanation/SKILL.md) | An animated lesson or Short at your requested length, with editable source, optional narration and timed captions for speech. | Model or user |
+
+Try the [runnable Explainroo project](skills/video-explanation/references/render.md) or browse [example lessons](skills/video-explanation/references/examples.md). Specify a duration or let the agent plan around the topic. A typical full lesson takes 2–5 minutes.
 
 Choose prose for a direct explanation, a diagram for relationships, HTML for exploration, and video for a paced visual lesson. The writing skill uses a practical simplified style; it does not certify ASD-STE100 compliance.
 

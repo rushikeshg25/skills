@@ -6,6 +6,8 @@ User-visible changes to this skill collection. Dates record changes on `main` in
 
 ### Changed
 
+- Replace the user-only `explainer-video` skill with [`video-explanation`](skills/video-explanation/SKILL.md). It supports automatic selection, custom durations, optional narration and a [runnable Explainroo example](skills/video-explanation/references/render.md). Install the new name and update prompts to `$video-explanation` or `/video-explanation`. The old command has no alias. See [migration steps](docs/getting-started.md#update-an-installation).
+
 - **`html-explainer`:** Restore static charts and flowcharts by default. Remove the animated-visuals guide; animation now requires an explicit request.
 
 - Skill-specific improvements and review examples are listed in the [per-skill change notes](docs/changes/).

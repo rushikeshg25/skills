@@ -1,0 +1,6 @@
+interface:
+  display_name: "Video Explanation"
+  short_description: "Create animated video lessons with optional narration"
+  default_prompt: "Use $video-explanation to turn this topic into an animated video with a worked example and editable source."
+policy:
+  allow_implicit_invocation: true
