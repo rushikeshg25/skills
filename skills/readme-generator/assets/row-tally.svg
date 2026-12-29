@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="272" viewBox="0 0 1200 272" role="img" aria-labelledby="name description">
+  <title id="name">Row Tally</title>
+  <desc id="description">Count repeated lines. Three rows containing a, b and a become two bars showing two for a and one for b.</desc>
+  <rect width="1200" height="272" rx="24" fill="#112730"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="68" y="132" fill="#f6fbfb" font-size="82" font-weight="bold" letter-spacing="-2">Row Tally</text>
+    <text x="72" y="194" fill="#bfdfdd" font-size="31">Count repeated lines</text>
+  </g>
+  <g transform="translate(638 46)" font-size="27" font-family="DejaVu Sans Mono, monospace">
+    <rect width="142" height="180" rx="12" fill="#213e48"/>
+    <path d="M0 60h142M0 120h142" stroke="#41616c" stroke-width="2"/>
+    <g fill="#77ebd4">
+      <text x="62" y="39">a</text>
+      <text x="62" y="159">a</text>
+    </g>
+    <text x="62" y="99" fill="#ffb286">b</text>
+    <path d="M178 90h54m-16-16 16 16-16 16" fill="none" stroke="#a6c0c6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <g fill="#77ebd4">
+      <text x="266" y="63">a</text>
+      <rect x="297" y="34" width="144" height="40" rx="6"/>
+      <text x="456" y="63">2</text>
+    </g>
+    <g fill="#ffb286">
+      <text x="266" y="135">b</text>
+      <rect x="297" y="106" width="72" height="40" rx="6"/>
+      <text x="384" y="135">1</text>
+    </g>
+  </g>
+</svg>

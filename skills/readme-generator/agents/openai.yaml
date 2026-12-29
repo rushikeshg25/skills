@@ -1,0 +1,4 @@
+interface:
+  display_name: "README Generator"
+  short_description: "Write project READMEs with verified quickstarts and banners"
+  default_prompt: "Use $readme-generator to refresh this project’s README with a verified quickstart, a custom banner and examples grounded in the source."

@@ -17,6 +17,7 @@ User-visible changes to this skill collection. Dates record changes on `main` in
 
 ### Added
 
+- Add [`readme-generator`](skills/readme-generator/SKILL.md) to create or refresh a project README with a custom SVG banner, tested examples and an optional byte-for-byte backup.
 - **`pr-description`:** Write clear PR and MR descriptions using `easy-understanding`, with concrete examples and evidence-based validation. See the [design notes](docs/changes/pr-description.md).
 - This changelog, with linked historical entries and migration guidance for renamed skills.
 - A getting-started guide with example prompts, installation updates, decision-log setup, and troubleshooting.
