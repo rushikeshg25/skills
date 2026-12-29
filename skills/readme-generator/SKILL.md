@@ -24,7 +24,7 @@ When a backup is requested and the README is a regular file, save the **current 
 python3 "$SKILL_DIR/scripts/backup_readme.py" README.md
 ```
 
-The helper copies bytes to `README-v1.md`, verifies the copy and leaves identical backups untouched. Pass the actual filename for other casing. Use `--backup NAME` for a different requested filename. For a first README, skip the backup.
+The helper verifies a temporary copy before creating `README-v1.md`. It uses a hard link to publish the copy without overwriting an existing file, then removes the temporary name. This requires a filesystem that supports hard links. If the copy fails, resolve the error and verify the backup before editing. Pass the actual filename for other casing. Use `--backup NAME` for a different requested filename. For a first README, skip the backup.
 
 If a backup differs, keep it intact. On a repeat refresh, an existing verified original satisfies a request to retain that original. If a fresh snapshot is required, use a free versioned name when permitted. Resolve a conflicting exact filename before replacing the README. Never update a backup to make a comparison pass. Link the retained copy in the new document when appropriate.
 
@@ -75,4 +75,4 @@ gdk-pixbuf-thumbnailer -s 1200 docs/row-tally.svg "$preview/wide.png"
 gdk-pixbuf-thumbnailer -s 384 docs/row-tally.svg "$preview/narrow.png"
 ```
 
-Use another trusted renderer if needed. Check cropping, contrast, fallback text and link placement. Verify both Markdown and HTML links, case-sensitive asset paths, heading fragments, badges and fenced examples in the intended renderer. Recheck any README-dependent scripts and inspect the diff for unrelated changes. Report the files, checks and gaps. Publishing requires separate authorization.
+Use another trusted renderer if needed. Check cropping, contrast, fallback text and link placement. Verify both Markdown and HTML links, case-sensitive asset paths, heading fragments, badges and fenced examples in the intended renderer. Recheck any README-dependent scripts and inspect the diff for unrelated changes. Report the files, checks and gaps. Publish only when the user has authorized it.

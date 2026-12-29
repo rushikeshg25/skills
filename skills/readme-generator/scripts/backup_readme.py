@@ -4,6 +4,7 @@ import argparse
 import os
 from pathlib import Path
 import stat
+import tempfile
 
 
 def local_file(name):
@@ -23,24 +24,39 @@ def snapshot(path):
         return stream.read()
 
 
+def publish_copy(source, target, original):
+    fd, draft = tempfile.mkstemp(dir=target.parent, prefix=".readme-")
+    try:
+        with os.fdopen(fd, "wb") as stream:
+            stream.write(original)
+            stream.flush()
+            os.fsync(stream.fileno())
+        if snapshot(Path(draft)) != original or snapshot(source) != original:
+            raise ValueError("README changed or temporary copy verification failed")
+        # Publish the complete file without replacing a concurrent backup.
+        os.link(draft, target)
+    finally:
+        os.unlink(draft)
+
+
 def backup(source, target):
     if source == target:
         raise ValueError("choose a separate backup filename")
     original = snapshot(source)
-    try:
-        flags = os.O_WRONLY | os.O_CREAT | os.O_EXCL | getattr(os, "O_BINARY", 0)
-        fd = os.open(target, flags, 0o600)
-    except FileExistsError:
-        if snapshot(target) != original:
-            raise ValueError(f"{target} differs and was preserved. Choose another backup name.")
-        if source.samefile(target):
-            raise ValueError("source and backup refer to the same file")
-        return f"Identical backup kept at {target}"
-    with os.fdopen(fd, "wb") as stream:
-        stream.write(original)
-    if snapshot(target) != original or snapshot(source) != original:
-        raise ValueError("README changed or backup verification failed. Check both files.")
-    return f"Verified copy at {target}"
+    created = False
+    if not os.path.lexists(target):
+        try:
+            publish_copy(source, target, original)
+            created = True
+        except FileExistsError:
+            pass  # Verify the other writer's file below.
+    if snapshot(target) != original:
+        raise ValueError(f"{target} differs and was preserved. Choose another backup name.")
+    if source.samefile(target):
+        raise ValueError("source and backup refer to the same file")
+    if snapshot(source) != original:
+        raise ValueError("README changed during backup. Check both files.")
+    return f"Verified copy at {target}" if created else f"Identical backup kept at {target}"
 
 
 if __name__ == "__main__":
