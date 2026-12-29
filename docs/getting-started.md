@@ -43,6 +43,7 @@ These examples use Codex's `$skill-name` syntax. For Claude Code, start the requ
 | Investigate a pipeline | “Use $pipeline-forensics to find why order 123 is stale in the report.” | A traced record and the first hop where evidence diverges, or explicit evidence gaps. |
 | Assess a plan | “Use $overbuild-check to assess whether this side project needs Kafka.” | Alternatives, costs, a measurable outcome, and stopping criteria. |
 | Explain clearly | “Use $easy-understanding to explain replication lag to a new engineer.” | Direct technical prose with necessary terms and qualifications preserved. |
+| Refresh a README | “Use $readme-generator to rewrite this README with a custom banner and a runnable first example. Keep the original as `README-v1.md`.” | A project-specific README, an SVG banner and an exact copy of the previous README. |
 | Explore interactively | “Use $html-explainer to explain compound interest with an adjustable rate.” | An HTML file with a working example and useful controls. |
 | Add a visual | “Use $add-diagram to add the retry sequence to docs/design.md.” | An edited document with a diagram compatible with its renderer. |
 | Make a video lesson | “Use $video-explanation to teach the dot product in three minutes with local narration.” | A landscape MP4, source, transcript and captions. See the [timed storyboard](../skills/video-explanation/references/examples.md#a-three-minute-math-lesson). |
